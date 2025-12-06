@@ -6,13 +6,13 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 // Database credentials - UPDATE THESE
-define('DB_HOST', 'sql200.infinityfree.com');
-define('DB_USER', 'if0_35745662');
-define('DB_PASS', 'angaliveer7');
-define('DB_NAME', 'if0_35745662_login');
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');  // Your MySQL username
+define('DB_PASS', '');      // Your MySQL password
+define('DB_NAME', 'newsstream_pro');
 
 // News API Configuration
-define('NEWS_API_KEY', 'ca046cea46d94c2b9f8e9a2cccb933e3'); // Get from https://newsapi.org
+define('NEWS_API_KEY', 'YOUR_NEWS_API_KEY_HERE'); // Get from https://newsapi.org
 define('NEWS_API_URL', 'https://newsapi.org/v2/');
 
 // Pagination
